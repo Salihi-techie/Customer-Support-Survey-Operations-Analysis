@@ -9,10 +9,6 @@
 
 ---
 
-## Dashboard Preview
-
----
-
 ## Problem Statement
 Support teams frequently optimize for ticket closure speed—such as First Contact Resolution (FCR)—without verifying whether the customer's actual issue was solved. Across 5,000 surveyed cases:
 - A **60.6% FCR rate** conceals an overall customer-reported resolution rate of just **54.8%** (leaving **45.2%** of surveyed customers unresolved).
