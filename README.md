@@ -10,8 +10,6 @@
 ---
 
 ## Dashboard Preview
-![Dashboard Overview](images/dashboard_overview.png)
-*(Replace `images/dashboard_overview.png` with your final Power BI dashboard screenshot)*
 
 ---
 
