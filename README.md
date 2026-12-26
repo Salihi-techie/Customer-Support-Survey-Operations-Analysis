@@ -1,4 +1,4 @@
-# Customer Support Survey & Operations Analysis (Power BI)
+# Customer Support Survey & Operations Analysis
 
 ![Power BI](https://img.shields.io/badge/Power%20BI-Desktop-F2C811?style=flat&logo=powerbi&logoColor=black)
 ![Power Query](https://img.shields.io/badge/ETL-Power%20Query-217346?style=flat)
